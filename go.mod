@@ -3,7 +3,7 @@ module github.com/jgraichen/os-image-updater
 go 1.27
 
 require (
-	github.com/creasty/defaults v1.11.0
+	github.com/creasty/defaults v1.11.1
 	github.com/davecgh/go-spew v1.1.1
 	github.com/gobwas/glob v1.1.0
 	github.com/gophercloud/gophercloud/v2 v2.16.0
